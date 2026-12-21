@@ -1,0 +1,8 @@
+- name: Beat-Anything
+  kicker: OPEN-SOURCE · 2D & THREE.JS 3D
+  kicker_zh: 开源项目 · 2D & THREE.JS 3D
+  summary: Drop any song to play or generate a bespoke 2D/3D browser rhythm game — 23 verified standalone worlds, zero-install browser MP3 remix, multi-agent studio harness, and Gymnasium RL arena.
+  summary_zh: 扔进任意一首歌，畅玩或生成专属 2D/3D 浏览器音乐游戏 —— 包含 23 款独立单品、纯前端拖入 MP3 秒玩、多 Agent 制作流水线与强化学习竞技场。
+  preview: /beat-anything/assets/readme/cover-wall.webp
+  demo_url: /beat-anything/
+  code_url: https://github.com/llj110/beat-anything

@@ -1,0 +1,23 @@
+<section class="section" id="projects" aria-labelledby="open-projects-title">
+  <div class="section-heading">
+    <div>
+      <p class="section-kicker">06 / OPEN SOURCE</p>
+      <h2 id="open-projects-title"><span data-lang="en">Open-source &amp; side projects</span><span data-lang="zh" lang="zh-CN">开源项目与实验</span></h2>
+    </div>
+    <span class="section-caption"><span data-lang="en">Tools &amp; interactive builds</span><span data-lang="zh" lang="zh-CN">开源工具与交互实验</span></span>
+  </div>
+  {% for item in site.data.open_projects %}
+  <article class="featured-project" style="border-bottom:0;{% unless forloop.first %}margin-top:8px;{% endunless %}">
+    <img src="{{ item.preview }}" alt="{{ item.name }} preview" width="290" height="192" loading="lazy">
+    <div>
+      <p class="section-kicker"><span data-lang="en">{{ item.kicker }}</span><span data-lang="zh" lang="zh-CN">{{ item.kicker_zh | default: item.kicker }}</span></p>
+      <h3 style="margin:0 0 6px;font:400 24px/1.25 var(--heading);color:var(--heading-ink);">{{ item.name }}</h3>
+      <p><span data-lang="en">{{ item.summary }}</span><span data-lang="zh" lang="zh-CN">{{ item.summary_zh }}</span></p>
+    </div>
+    <div class="paper-links">
+      {% if item.demo_url %}<a class="paper-link paper-link-demo" href="{{ item.demo_url }}" target="_blank" rel="noopener noreferrer"><span data-lang="en">Live Demo</span><span data-lang="zh" lang="zh-CN">在线试玩</span> ↗</a>{% endif %}
+      {% if item.code_url %}<a class="paper-link paper-link-code" href="{{ item.code_url }}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>{% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</section>
